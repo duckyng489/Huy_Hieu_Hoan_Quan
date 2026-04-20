@@ -1,0 +1,41 @@
+[1.636s] Invoking command in '/home/tamtue/ros2_ws/src/manual_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/build/manual_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/manual_navigation build --build-base /home/tamtue/ros2_ws/src/build/manual_navigation/build install --record /home/tamtue/ros2_ws/src/build/manual_navigation/install.log --single-version-externally-managed install_data
+[2.340s] running egg_info
+[2.340s] creating ../build/manual_navigation/manual_navigation.egg-info
+[2.357s] writing ../build/manual_navigation/manual_navigation.egg-info/PKG-INFO
+[2.357s] writing dependency_links to ../build/manual_navigation/manual_navigation.egg-info/dependency_links.txt
+[2.357s] writing entry points to ../build/manual_navigation/manual_navigation.egg-info/entry_points.txt
+[2.357s] writing requirements to ../build/manual_navigation/manual_navigation.egg-info/requires.txt
+[2.357s] writing top-level names to ../build/manual_navigation/manual_navigation.egg-info/top_level.txt
+[2.358s] writing manifest file '../build/manual_navigation/manual_navigation.egg-info/SOURCES.txt'
+[2.392s] reading manifest file '../build/manual_navigation/manual_navigation.egg-info/SOURCES.txt'
+[2.393s] writing manifest file '../build/manual_navigation/manual_navigation.egg-info/SOURCES.txt'
+[2.393s] running build
+[2.393s] running build_py
+[2.393s] creating /home/tamtue/ros2_ws/src/build/manual_navigation/build
+[2.393s] creating /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib
+[2.393s] creating /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+[2.393s] copying manual_navigation/__init__.py -> /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+[2.393s] copying manual_navigation/square_controller_v2.py -> /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+[2.393s] copying manual_navigation/square_controller.py -> /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+[2.393s] running install
+[2.398s] running install_lib
+[2.437s] creating /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+[2.437s] copying /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation/__init__.py -> /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+[2.437s] copying /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation/square_controller_v2.py -> /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+[2.437s] copying /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation/square_controller.py -> /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+[2.437s] byte-compiling /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation/__init__.py to __init__.cpython-312.pyc
+[2.437s] byte-compiling /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation/square_controller_v2.py to square_controller_v2.cpython-312.pyc
+[2.438s] byte-compiling /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation/square_controller.py to square_controller.cpython-312.pyc
+[2.439s] running install_data
+[2.439s] creating /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index
+[2.439s] creating /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index/resource_index
+[2.439s] creating /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index/resource_index/packages
+[2.439s] copying resource/manual_navigation -> /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index/resource_index/packages
+[2.439s] copying package.xml -> /home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation
+[2.439s] running install_egg_info
+[2.480s] Copying ../build/manual_navigation/manual_navigation.egg-info to /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation-0.0.0-py3.12.egg-info
+[2.481s] running install_scripts
+[2.595s] Installing square_controller script to /home/tamtue/ros2_ws/src/install/manual_navigation/lib/manual_navigation
+[2.595s] Installing square_controller_v2 script to /home/tamtue/ros2_ws/src/install/manual_navigation/lib/manual_navigation
+[2.595s] writing list of installed files to '/home/tamtue/ros2_ws/src/build/manual_navigation/install.log'
+[2.622s] Invoked command in '/home/tamtue/ros2_ws/src/manual_navigation' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/build/manual_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/manual_navigation build --build-base /home/tamtue/ros2_ws/src/build/manual_navigation/build install --record /home/tamtue/ros2_ws/src/build/manual_navigation/install.log --single-version-externally-managed install_data

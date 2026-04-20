@@ -1,0 +1,3 @@
+[console_scripts]
+square_controller = manual_navigation.square_controller:main
+square_controller_v2 = manual_navigation.square_controller_v2:main

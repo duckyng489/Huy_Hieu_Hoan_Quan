@@ -1,0 +1,378 @@
+[0.195s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.195s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7b7778e1cc20>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b7778fab9e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b7778fab9e0>>)
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.262s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.262s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tamtue/ros2_ws/src'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extension 'ignore'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extension 'ignore_ament_install'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extensions ['colcon_pkg']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extension 'colcon_pkg'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extensions ['colcon_meta']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extension 'colcon_meta'
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extensions ['ros']
+[0.303s] Level 1:colcon.colcon_core.package_identification:_identify(manual_navigation) by extension 'ros'
+[0.307s] DEBUG:colcon.colcon_core.package_identification:Package 'manual_navigation' with type 'ros.ament_python' and name 'manual_navigation'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extension 'ignore'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extension 'ignore_ament_install'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extensions ['colcon_pkg']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extension 'colcon_pkg'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extensions ['colcon_meta']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extension 'colcon_meta'
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extensions ['ros']
+[0.307s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_bringup) by extension 'ros'
+[0.312s] DEBUG:colcon.colcon_core.package_identification:Package 'omni_base_bringup' with type 'ros.ament_cmake' and name 'omni_base_bringup'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extensions ['ignore', 'ignore_ament_install']
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extension 'ignore'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extension 'ignore_ament_install'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extensions ['colcon_pkg']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extension 'colcon_pkg'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extensions ['colcon_meta']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extension 'colcon_meta'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extensions ['ros']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_controller_configuration) by extension 'ros'
+[0.314s] DEBUG:colcon.colcon_core.package_identification:Package 'omni_base_controller_configuration' with type 'ros.ament_cmake' and name 'omni_base_controller_configuration'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extension 'ignore_ament_install'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extensions ['colcon_pkg']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extension 'colcon_pkg'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extensions ['colcon_meta']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extension 'colcon_meta'
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extensions ['ros']
+[0.315s] Level 1:colcon.colcon_core.package_identification:_identify(omni_base_description) by extension 'ros'
+[0.316s] DEBUG:colcon.colcon_core.package_identification:Package 'omni_base_description' with type 'ros.ament_cmake' and name 'omni_base_description'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extension 'ignore'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extension 'ignore_ament_install'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extensions ['colcon_pkg']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extension 'colcon_pkg'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extensions ['colcon_meta']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extension 'colcon_meta'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extensions ['ros']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(pal_urdf_utils) by extension 'ros'
+[0.317s] DEBUG:colcon.colcon_core.package_identification:Package 'pal_urdf_utils' with type 'ros.ament_cmake' and name 'pal_urdf_utils'
+[0.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.359s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 441 installed packages in /opt/ros/jazzy
+[0.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'cmake_args' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'cmake_target' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'manual_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.415s] DEBUG:colcon.colcon_core.verb:Building package 'manual_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tamtue/ros2_ws/src/build/manual_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tamtue/ros2_ws/src/install/manual_navigation', 'merge_install': False, 'path': '/home/tamtue/ros2_ws/src/manual_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'cmake_args' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'cmake_target' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'cmake_clean_cache' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'cmake_clean_first' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'cmake_force_configure' from command line to 'False'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'ament_cmake_args' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'catkin_cmake_args' from command line to 'None'
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'omni_base_controller_configuration' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.415s] DEBUG:colcon.colcon_core.verb:Building package 'omni_base_controller_configuration' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration', 'merge_install': False, 'path': '/home/tamtue/ros2_ws/src/omni_base_controller_configuration', 'symlink_install': False, 'test_result_base': None}
+[0.415s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'cmake_target' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'cmake_clean_cache' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'cmake_clean_first' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'cmake_force_configure' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'ament_cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'catkin_cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'pal_urdf_utils' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.416s] DEBUG:colcon.colcon_core.verb:Building package 'pal_urdf_utils' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tamtue/ros2_ws/src/build/pal_urdf_utils', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tamtue/ros2_ws/src/install/pal_urdf_utils', 'merge_install': False, 'path': '/home/tamtue/ros2_ws/src/pal_urdf_utils', 'symlink_install': False, 'test_result_base': None}
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'cmake_target' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.416s] DEBUG:colcon.colcon_core.verb:Building package 'omni_base_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tamtue/ros2_ws/src/build/omni_base_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tamtue/ros2_ws/src/install/omni_base_description', 'merge_install': False, 'path': '/home/tamtue/ros2_ws/src/omni_base_description', 'symlink_install': False, 'test_result_base': None}
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'cmake_target' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.416s] Level 5:colcon.colcon_core.verb:set package 'omni_base_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.416s] DEBUG:colcon.colcon_core.verb:Building package 'omni_base_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tamtue/ros2_ws/src/build/omni_base_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tamtue/ros2_ws/src/install/omni_base_bringup', 'merge_install': False, 'path': '/home/tamtue/ros2_ws/src/omni_base_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.416s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.417s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.417s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tamtue/ros2_ws/src/pal_urdf_utils' with build type 'ament_cmake'
+[0.417s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tamtue/ros2_ws/src/pal_urdf_utils'
+[0.420s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.420s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.420s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.423s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tamtue/ros2_ws/src/omni_base_controller_configuration' with build type 'ament_cmake'
+[0.423s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tamtue/ros2_ws/src/omni_base_controller_configuration'
+[0.423s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.423s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.426s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tamtue/ros2_ws/src/manual_navigation' with build type 'ament_python'
+[0.426s] Level 1:colcon.colcon_core.shell:create_environment_hook('manual_navigation', 'ament_prefix_path')
+[0.426s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/hook/ament_prefix_path.ps1'
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/hook/ament_prefix_path.dsv'
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/hook/ament_prefix_path.sh'
+[0.428s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.428s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.433s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/pal_urdf_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tamtue/ros2_ws/src/pal_urdf_utils -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/pal_urdf_utils
+[0.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tamtue/ros2_ws/src/omni_base_controller_configuration -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration
+[1.130s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tamtue/ros2_ws/src/manual_navigation'
+[1.130s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.130s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.062s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/manual_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/build/manual_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/manual_navigation build --build-base /home/tamtue/ros2_ws/src/build/manual_navigation/build install --record /home/tamtue/ros2_ws/src/build/manual_navigation/install.log --single-version-externally-managed install_data
+[2.063s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tamtue/ros2_ws/src/omni_base_controller_configuration -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration
+[2.064s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/omni_base_controller_configuration -- -j12 -l12
+[2.128s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/pal_urdf_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tamtue/ros2_ws/src/pal_urdf_utils -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/pal_urdf_utils
+[2.133s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/pal_urdf_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/pal_urdf_utils -- -j12 -l12
+[2.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/omni_base_controller_configuration -- -j12 -l12
+[2.322s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/omni_base_controller_configuration
+[2.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/pal_urdf_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/pal_urdf_utils -- -j12 -l12
+[2.341s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/pal_urdf_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/pal_urdf_utils
+[2.385s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_base_controller_configuration)
+[2.385s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_controller_configuration' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/omni_base_controller_configuration
+[2.390s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration' for CMake module files
+[2.391s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration' for CMake config files
+[2.392s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_controller_configuration', 'cmake_prefix_path')
+[2.392s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/hook/cmake_prefix_path.ps1'
+[2.392s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/hook/cmake_prefix_path.dsv'
+[2.393s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/hook/cmake_prefix_path.sh'
+[2.394s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/bin'
+[2.394s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/lib/pkgconfig/omni_base_controller_configuration.pc'
+[2.394s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/lib/python3.12/site-packages'
+[2.394s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/bin'
+[2.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.ps1'
+[2.395s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.dsv'
+[2.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.sh'
+[2.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.bash'
+[2.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.zsh'
+[2.399s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/colcon-core/packages/omni_base_controller_configuration)
+[2.400s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_base_controller_configuration)
+[2.400s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration' for CMake module files
+[2.400s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration' for CMake config files
+[2.400s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_controller_configuration', 'cmake_prefix_path')
+[2.400s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/hook/cmake_prefix_path.ps1'
+[2.401s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/hook/cmake_prefix_path.dsv'
+[2.401s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/hook/cmake_prefix_path.sh'
+[2.401s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/bin'
+[2.401s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/lib/pkgconfig/omni_base_controller_configuration.pc'
+[2.401s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/lib/python3.12/site-packages'
+[2.402s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/bin'
+[2.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.ps1'
+[2.402s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.dsv'
+[2.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.sh'
+[2.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.bash'
+[2.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/omni_base_controller_configuration/package.zsh'
+[2.403s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration/share/colcon-core/packages/omni_base_controller_configuration)
+[2.436s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pal_urdf_utils)
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils' for CMake module files
+[2.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/pal_urdf_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/pal_urdf_utils
+[2.437s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils' for CMake config files
+[2.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('pal_urdf_utils', 'cmake_prefix_path')
+[2.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/hook/cmake_prefix_path.ps1'
+[2.438s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/hook/cmake_prefix_path.dsv'
+[2.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/hook/cmake_prefix_path.sh'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/bin'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/lib/pkgconfig/pal_urdf_utils.pc'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/lib/python3.12/site-packages'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/bin'
+[2.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.ps1'
+[2.440s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.dsv'
+[2.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.sh'
+[2.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.bash'
+[2.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.zsh'
+[2.441s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/colcon-core/packages/pal_urdf_utils)
+[2.441s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pal_urdf_utils)
+[2.441s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils' for CMake module files
+[2.442s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils' for CMake config files
+[2.442s] Level 1:colcon.colcon_core.shell:create_environment_hook('pal_urdf_utils', 'cmake_prefix_path')
+[2.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/hook/cmake_prefix_path.ps1'
+[2.443s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/hook/cmake_prefix_path.dsv'
+[2.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/hook/cmake_prefix_path.sh'
+[2.443s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/bin'
+[2.443s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/lib/pkgconfig/pal_urdf_utils.pc'
+[2.443s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/lib/python3.12/site-packages'
+[2.444s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/bin'
+[2.444s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.ps1'
+[2.444s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.dsv'
+[2.444s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.sh'
+[2.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.bash'
+[2.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/pal_urdf_utils/package.zsh'
+[2.445s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/pal_urdf_utils/share/colcon-core/packages/pal_urdf_utils)
+[2.445s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tamtue/ros2_ws/src/omni_base_description' with build type 'ament_cmake'
+[2.445s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tamtue/ros2_ws/src/omni_base_description'
+[2.446s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.446s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_description': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tamtue/ros2_ws/src/omni_base_description -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/omni_base_description
+[3.048s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation' for CMake module files
+[3.049s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/manual_navigation' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/build/manual_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/manual_navigation build --build-base /home/tamtue/ros2_ws/src/build/manual_navigation/build install --record /home/tamtue/ros2_ws/src/build/manual_navigation/install.log --single-version-externally-managed install_data
+[3.049s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation' for CMake config files
+[3.049s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation/lib'
+[3.050s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation/bin'
+[3.050s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation/lib/pkgconfig/manual_navigation.pc'
+[3.050s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages'
+[3.050s] Level 1:colcon.colcon_core.shell:create_environment_hook('manual_navigation', 'pythonpath')
+[3.050s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/hook/pythonpath.ps1'
+[3.050s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/hook/pythonpath.dsv'
+[3.050s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/hook/pythonpath.sh'
+[3.051s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/manual_navigation/bin'
+[3.051s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(manual_navigation)
+[3.051s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/package.ps1'
+[3.051s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/package.dsv'
+[3.052s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/package.sh'
+[3.052s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/package.bash'
+[3.052s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation/package.zsh'
+[3.052s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/manual_navigation/share/colcon-core/packages/manual_navigation)
+[3.657s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_description' returned '0': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tamtue/ros2_ws/src/omni_base_description -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/omni_base_description
+[3.657s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_description': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/omni_base_description -- -j12 -l12
+[4.032s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_description' returned '0': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/omni_base_description -- -j12 -l12
+[4.041s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_description': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/omni_base_description
+[4.116s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_base_description)
+[4.116s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description' for CMake module files
+[4.116s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_description' returned '0': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/omni_base_description
+[4.117s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description' for CMake config files
+[4.117s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_description', 'cmake_prefix_path')
+[4.117s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/cmake_prefix_path.ps1'
+[4.118s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/cmake_prefix_path.dsv'
+[4.118s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/cmake_prefix_path.sh'
+[4.118s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/lib'
+[4.118s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/bin'
+[4.118s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/lib/pkgconfig/omni_base_description.pc'
+[4.118s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages'
+[4.118s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_description', 'pythonpath')
+[4.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/pythonpath.ps1'
+[4.119s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/pythonpath.dsv'
+[4.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/pythonpath.sh'
+[4.119s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/bin'
+[4.120s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.ps1'
+[4.120s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.dsv'
+[4.120s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.sh'
+[4.120s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.bash'
+[4.121s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.zsh'
+[4.121s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/omni_base_description/share/colcon-core/packages/omni_base_description)
+[4.121s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_base_description)
+[4.121s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description' for CMake module files
+[4.122s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description' for CMake config files
+[4.122s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_description', 'cmake_prefix_path')
+[4.122s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/cmake_prefix_path.ps1'
+[4.123s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/cmake_prefix_path.dsv'
+[4.123s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/cmake_prefix_path.sh'
+[4.123s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/lib'
+[4.123s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/bin'
+[4.123s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/lib/pkgconfig/omni_base_description.pc'
+[4.123s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages'
+[4.123s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_description', 'pythonpath')
+[4.124s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/pythonpath.ps1'
+[4.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/pythonpath.dsv'
+[4.124s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/hook/pythonpath.sh'
+[4.125s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_description/bin'
+[4.125s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.ps1'
+[4.125s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.dsv'
+[4.125s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.sh'
+[4.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.bash'
+[4.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_description/share/omni_base_description/package.zsh'
+[4.126s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/omni_base_description/share/colcon-core/packages/omni_base_description)
+[4.126s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tamtue/ros2_ws/src/omni_base_bringup' with build type 'ament_cmake'
+[4.126s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tamtue/ros2_ws/src/omni_base_bringup'
+[4.127s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.127s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.136s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_bringup': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tamtue/ros2_ws/src/omni_base_bringup -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/omni_base_bringup
+[5.088s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_bringup' returned '0': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tamtue/ros2_ws/src/omni_base_bringup -DCMAKE_INSTALL_PREFIX=/home/tamtue/ros2_ws/src/install/omni_base_bringup
+[5.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_bringup': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/omni_base_bringup -- -j12 -l12
+[5.128s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_bringup' returned '0': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tamtue/ros2_ws/src/build/omni_base_bringup -- -j12 -l12
+[5.129s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tamtue/ros2_ws/src/build/omni_base_bringup': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/omni_base_bringup
+[5.163s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_base_bringup)
+[5.164s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup' for CMake module files
+[5.164s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tamtue/ros2_ws/src/build/omni_base_bringup' returned '0': AMENT_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tamtue/ros2_ws/src/install/omni_base_description:/home/tamtue/ros2_ws/src/install/pal_urdf_utils:/home/tamtue/ros2_ws/src/install/omni_base_controller_configuration:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tamtue/ros2_ws/src/install/omni_base_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tamtue/ros2_ws/src/build/omni_base_bringup
+[5.165s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup' for CMake config files
+[5.165s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_bringup', 'cmake_prefix_path')
+[5.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/hook/cmake_prefix_path.ps1'
+[5.165s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/hook/cmake_prefix_path.dsv'
+[5.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/hook/cmake_prefix_path.sh'
+[5.166s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/bin'
+[5.166s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/lib/pkgconfig/omni_base_bringup.pc'
+[5.166s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/lib/python3.12/site-packages'
+[5.166s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/bin'
+[5.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.ps1'
+[5.167s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.dsv'
+[5.167s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.sh'
+[5.167s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.bash'
+[5.167s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.zsh'
+[5.168s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/colcon-core/packages/omni_base_bringup)
+[5.168s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_base_bringup)
+[5.168s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup' for CMake module files
+[5.168s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup' for CMake config files
+[5.169s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_base_bringup', 'cmake_prefix_path')
+[5.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/hook/cmake_prefix_path.ps1'
+[5.169s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/hook/cmake_prefix_path.dsv'
+[5.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/hook/cmake_prefix_path.sh'
+[5.170s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/bin'
+[5.170s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/lib/pkgconfig/omni_base_bringup.pc'
+[5.170s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/lib/python3.12/site-packages'
+[5.170s] Level 1:colcon.colcon_core.environment:checking '/home/tamtue/ros2_ws/src/install/omni_base_bringup/bin'
+[5.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.ps1'
+[5.171s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.dsv'
+[5.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.sh'
+[5.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.bash'
+[5.172s] INFO:colcon.colcon_core.shell:Creating package script '/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/omni_base_bringup/package.zsh'
+[5.172s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tamtue/ros2_ws/src/install/omni_base_bringup/share/colcon-core/packages/omni_base_bringup)
+[5.172s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.172s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.172s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.172s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.179s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.179s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.179s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.197s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.197s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tamtue/ros2_ws/src/install/local_setup.ps1'
+[5.198s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tamtue/ros2_ws/src/install/_local_setup_util_ps1.py'
+[5.199s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tamtue/ros2_ws/src/install/setup.ps1'
+[5.200s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tamtue/ros2_ws/src/install/local_setup.sh'
+[5.200s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tamtue/ros2_ws/src/install/_local_setup_util_sh.py'
+[5.200s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tamtue/ros2_ws/src/install/setup.sh'
+[5.201s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tamtue/ros2_ws/src/install/local_setup.bash'
+[5.201s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tamtue/ros2_ws/src/install/setup.bash'
+[5.202s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tamtue/ros2_ws/src/install/local_setup.zsh'
+[5.203s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tamtue/ros2_ws/src/install/setup.zsh'

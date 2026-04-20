@@ -1,0 +1,39 @@
+running egg_info
+creating ../build/manual_navigation/manual_navigation.egg-info
+writing ../build/manual_navigation/manual_navigation.egg-info/PKG-INFO
+writing dependency_links to ../build/manual_navigation/manual_navigation.egg-info/dependency_links.txt
+writing entry points to ../build/manual_navigation/manual_navigation.egg-info/entry_points.txt
+writing requirements to ../build/manual_navigation/manual_navigation.egg-info/requires.txt
+writing top-level names to ../build/manual_navigation/manual_navigation.egg-info/top_level.txt
+writing manifest file '../build/manual_navigation/manual_navigation.egg-info/SOURCES.txt'
+reading manifest file '../build/manual_navigation/manual_navigation.egg-info/SOURCES.txt'
+writing manifest file '../build/manual_navigation/manual_navigation.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/tamtue/ros2_ws/src/build/manual_navigation/build
+creating /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib
+creating /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+copying manual_navigation/__init__.py -> /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+copying manual_navigation/square_controller_v2.py -> /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+copying manual_navigation/square_controller.py -> /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation
+running install
+running install_lib
+creating /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+copying /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation/__init__.py -> /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+copying /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation/square_controller_v2.py -> /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+copying /home/tamtue/ros2_ws/src/build/manual_navigation/build/lib/manual_navigation/square_controller.py -> /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation
+byte-compiling /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation/square_controller_v2.py to square_controller_v2.cpython-312.pyc
+byte-compiling /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation/square_controller.py to square_controller.cpython-312.pyc
+running install_data
+creating /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index
+creating /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index/resource_index
+creating /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index/resource_index/packages
+copying resource/manual_navigation -> /home/tamtue/ros2_ws/src/install/manual_navigation/share/ament_index/resource_index/packages
+copying package.xml -> /home/tamtue/ros2_ws/src/install/manual_navigation/share/manual_navigation
+running install_egg_info
+Copying ../build/manual_navigation/manual_navigation.egg-info to /home/tamtue/ros2_ws/src/install/manual_navigation/lib/python3.12/site-packages/manual_navigation-0.0.0-py3.12.egg-info
+running install_scripts
+Installing square_controller script to /home/tamtue/ros2_ws/src/install/manual_navigation/lib/manual_navigation
+Installing square_controller_v2 script to /home/tamtue/ros2_ws/src/install/manual_navigation/lib/manual_navigation
+writing list of installed files to '/home/tamtue/ros2_ws/src/build/manual_navigation/install.log'
